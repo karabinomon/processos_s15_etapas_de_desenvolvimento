@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Prática: Metodologias Ágeis e Ciclo de Desenvolvimento</title>
+    <meta name="description" content="Atividade interativa sobre ciclo de desenvolvimento de software, metodologias ágeis vs cascata, requisitos e incrementos.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Principal -->
+        <header class="app-header">
+            <h1>Atividade Prática Interativa</h1>
+            <p class="subtitle">Metodologias Ágeis vs. Cascata, Ciclo de Vida e Planejamento Incremental</p>
+        </header>
+
+        <!-- Indicador de Progresso / Stepper -->
+        <div class="stepper-container" id="stepper">
+            <div class="step-item active" data-step="1">
+                <div class="step-circle">1</div>
+                <span class="step-title">Tema</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step-item" data-step="2">
+                <div class="step-circle">2</div>
+                <span class="step-title">Visão do App</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step-item" data-step="3">
+                <div class="step-circle">3</div>
+                <span class="step-title">Etapas do Ciclo</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step-item" data-step="4">
+                <div class="step-circle">4</div>
+                <span class="step-title">Requisitos</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step-item" data-step="5">
+                <div class="step-circle">5</div>
+                <span class="step-title">Incrementos</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step-item" data-step="6">
+                <div class="step-circle">6</div>
+                <span class="step-title">Ágil vs Cascata</span>
+            </div>
+        </div>
+
+        <!-- Conteúdo do Formulário / Atividade -->
+        <form id="activityForm" onsubmit="return false;">
+            
+            <!-- ETAPA 1: Nome e Tema -->
+            <section class="card-section active-section" id="section-1">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-user-gear"></i> 1. Identificação e Escolha do Tema</h2>
+                    <p>Preencha seu nome completo e escolha a área temática para desenvolver o seu aplicativo ou serviço.</p>
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentName"><i class="fa-solid fa-id-card"></i> Nome Completo do Estudante <span class="required">*</span></label>
+                    <input type="text" id="studentName" class="form-input" placeholder="Ex: Maria Silva Santos" required>
+                </div>
+
+                <div class="form-group">
+                    <label><i class="fa-solid fa-lightbulb"></i> Selecione o Tema do Aplicativo/Serviço <span class="required">*</span></label>
+                    <div class="theme-grid">
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Academia e Fitness" required>
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                                <h3>Academia e Fitness</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Educação">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <h3>Educação</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Finanças e Educação Financeira">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-wallet"></i></div>
+                                <h3>Finanças e Ed. Financeira</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Gerenciamento de Tarefas">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-list-check"></i></div>
+                                <h3>Gerenciamento de Tarefas</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Chatbot e Telegram">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-robot"></i></div>
+                                <h3>Chatbot e Telegram</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Ecommerce">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                                <h3>Ecommerce</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Stream">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-circle-play"></i></div>
+                                <h3>Stream</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Serviços e Utilitários Domésticos">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-house-gear"></i></div>
+                                <h3>Serviços Domésticos</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Sustentabilidade e Meio Ambiente">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-leaf"></i></div>
+                                <h3>Sustentabilidade</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Mundo Pet">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-paw"></i></div>
+                                <h3>Mundo Pet</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Gastronomia e Alimentação">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-utensils"></i></div>
+                                <h3>Gastronomia</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Saúde e Bem-estar Mental">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-brain"></i></div>
+                                <h3>Saúde e Bem-estar</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Eventos e Entretenimento">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-ticket"></i></div>
+                                <h3>Eventos e Entretenimento</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Mobilidade Urbana e Viagens">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-plane-departure"></i></div>
+                                <h3>Mobilidade e Viagens</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card">
+                            <input type="radio" name="projectTheme" value="Impacto Social e Voluntariado">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                                <h3>Impacto Social</h3>
+                            </div>
+                        </label>
+
+                        <label class="theme-card theme-custom">
+                            <input type="radio" name="projectTheme" value="Custom">
+                            <div class="theme-content">
+                                <div class="theme-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+                                <h3>Outro (Personalizado)</h3>
+                                <input type="text" id="customThemeInput" class="form-input custom-input" placeholder="Digite o tema aqui..." disabled>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-primary btn-next" onclick="goToStep(2)">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- ETAPA 2: Visão do Aplicativo (NOVA QUESTÃO DISSERTATIVA) -->
+            <section class="card-section" id="section-2">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-compass-drafting"></i> 2. Visão Geral e Proposta do Aplicativo</h2>
+                    <p>Detalhamento da ideia, objetivos, público-alvo, plataforma e motivação do projeto escolhido.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="appDescription">
+                        <i class="fa-solid fa-circle-info"></i> Descrição do Aplicativo/Serviço <span class="required">*</span>
+                    </label>
+                    <textarea id="appDescription" class="form-textarea" rows="4" placeholder="Descreva brevemente o que seu aplicativo faz e suas principais funcionalidades..." required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="appTargetAudience"><i class="fa-solid fa-users"></i> Público-Alvo <span class="required">*</span></label>
+                        <input type="text" id="appTargetAudience" class="form-input" placeholder="Ex: Estudantes universitários, Tutores de Pets, Praticantes de corrida..." required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="appPlatform"><i class="fa-solid fa-mobile-screen"></i> Plataforma / Meio <span class="required">*</span></label>
+                        <select id="appPlatform" class="form-select" required>
+                            <option value="">Selecione...</option>
+                            <option value="Web (Navegador)">Web (Navegador)</option>
+                            <option value="Mobile (iOS / Android)">Mobile (iOS / Android)</option>
+                            <option value="Ambos (Web e Mobile)">Ambos (Web e Mobile)</option>
+                            <option value="Chatbot (Telegram / WhatsApp)">Chatbot (Telegram / WhatsApp)</option>
+                            <option value="Desktop / Outro">Desktop / Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="appMotivation">
+                        <i class="fa-solid fa-rocket"></i> Qual o objetivo principal e a motivação para desenvolver este aplicativo? <span class="required">*</span>
+                    </label>
+                    <textarea id="appMotivation" class="form-textarea" rows="4" placeholder="Explique qual dor/problema do usuário o app resolve e por que ele é relevante..." required></textarea>
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-secondary" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                    <button type="button" class="btn btn-primary" onclick="goToStep(3)">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- ETAPA 3: Organizar Etapas do Ciclo -->
+            <section class="card-section" id="section-3">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-diagram-project"></i> 3. Etapas do Ciclo de Desenvolvimento de Software</h2>
+                    <p>Organize as caixas abaixo na ordem cronológica correta do ciclo de vida de desenvolvimento.</p>
+                </div>
+
+                <div class="instruction-box">
+                    <i class="fa-solid fa-shuffle"></i> <strong>Atenção:</strong> As etapas foram embaralhadas! Arraste as caixas ou utilize as setas para colocar na ordem correta. Você só poderá avançar quando acertar a sequência.
+                </div>
+
+                <div id="stageValidationStatus" style="display: none;"></div>
+
+                <div class="drag-container" id="stagesContainer">
+                    <!-- Gerado via JavaScript -->
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-secondary" onclick="goToStep(2)"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                    <button type="button" class="btn btn-accent" onclick="checkStagesOrder()"><i class="fa-solid fa-check-double"></i> Verificar Ordem</button>
+                    <button type="button" class="btn btn-primary" onclick="goToStep(4)">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- ETAPA 4: Requisitos em Bullet List -->
+            <section class="card-section" id="section-4">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-list-check"></i> 4. Requisitos do Aplicativo</h2>
+                    <p>Cadastre os requisitos funcionais e não-funcionais essenciais para o seu projeto.</p>
+                </div>
+
+                <div class="add-req-box">
+                    <div class="form-row">
+                        <input type="text" id="newReqInput" class="form-input" placeholder="Ex: O usuário deve poder realizar login com conta Google">
+                        <select id="reqTypeSelect" class="form-select">
+                            <option value="Funcional">Funcional (RF)</option>
+                            <option value="Não-Funcional">Não-Funcional (RNF)</option>
+                        </select>
+                        <button type="button" class="btn btn-accent" onclick="addRequirement()"><i class="fa-solid fa-plus"></i> Adicionar</button>
+                    </div>
+                </div>
+
+                <div class="requirements-list-wrapper">
+                    <h3><i class="fa-solid fa-list-ul"></i> Lista de Requisitos Cadastrados (<span id="reqCount">0</span>)</h3>
+                    <ul class="bullet-list" id="requirementsList">
+                        <!-- Itens inseridos dinamicamente -->
+                    </ul>
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-secondary" onclick="goToStep(3)"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                    <button type="button" class="btn btn-primary" onclick="goToStep(5)">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- ETAPA 5: Incrementos e Prazos -->
+            <section class="card-section" id="section-5">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-rocket"></i> 5. Planejamento de Incrementos e Prazos</h2>
+                    <p>Distribua os requisitos cadastrados em pelo menos 2 incrementos e defina a estimativa de tempo de cada um.</p>
+                </div>
+
+                <div id="incrementsContainer">
+                    <!-- Incremento 1 -->
+                    <div class="increment-card" id="inc-1">
+                        <div class="inc-header">
+                            <h3><i class="fa-solid fa-cubes"></i> Incremento 1 (MVP - Produto Mínimo Viável)</h3>
+                            <div class="inc-time-wrapper">
+                                <label><i class="fa-solid fa-clock"></i> Estimativa de Tempo:</label>
+                                <input type="text" class="form-input inc-time" placeholder="Ex: 2 Semanas ou 10 dias" required>
+                            </div>
+                        </div>
+                        <div class="inc-body">
+                            <p class="inc-instruction">Selecione os requisitos contidos neste Incremento 1:</p>
+                            <div class="inc-req-checkboxes" id="inc1-reqs">
+                                <!-- Preenchido dinamicamente -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Incremento 2 -->
+                    <div class="increment-card" id="inc-2">
+                        <div class="inc-header">
+                            <h3><i class="fa-solid fa-cubes-stacked"></i> Incremento 2 (Expansão de Recursos)</h3>
+                            <div class="inc-time-wrapper">
+                                <label><i class="fa-solid fa-clock"></i> Estimativa de Tempo:</label>
+                                <input type="text" class="form-input inc-time" placeholder="Ex: 3 Semanas ou 15 dias" required>
+                            </div>
+                        </div>
+                        <div class="inc-body">
+                            <p class="inc-instruction">Selecione os requisitos contidos neste Incremento 2:</p>
+                            <div class="inc-req-checkboxes" id="inc2-reqs">
+                                <!-- Preenchido dinamicamente -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-secondary" onclick="goToStep(4)"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                    <button type="button" class="btn btn-primary" onclick="goToStep(6)">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- ETAPA 6: Ágil vs Cascata -->
+            <section class="card-section" id="section-6">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-scale-balanced"></i> 6. Modelo Ágil vs. Modelo Cascata</h2>
+                    <p>Analise e responda sobre a aplicação das metodologias de desenvolvimento de software no seu projeto.</p>
+                </div>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <div>
+                        <strong>Contexto:</strong> O modelo Cascata (Waterfall) segue etapas sequenciais e rígidas, enquanto o modelo Ágil (Agile) prioriza entregas contínuas, adaptabilidade e feedback frequente do cliente.
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="agileVsWaterfallText">
+                        <i class="fa-solid fa-file-pen"></i> Quais as principais vantagens de utilizar o Modelo Ágil em relação ao Modelo Cascata no desenvolvimento do aplicativo escolhido? <span class="required">*</span>
+                    </label>
+                    <textarea id="agileVsWaterfallText" class="form-textarea" rows="6" placeholder="Explique considerando fatores como: flexibilidade a mudanças de requisitos, entrega rápida de valor (MVP), gestão de riscos e envolvimento do cliente/usuário..." required></textarea>
+                    <div class="char-counter"><span id="charCount">0</span> caracteres</div>
+                </div>
+
+                <div class="export-banner">
+                    <div class="export-info">
+                        <i class="fa-solid fa-file-pdf export-icon"></i>
+                        <div>
+                            <h3>Pronto para entregar sua atividade?</h3>
+                            <p>Revise suas respostas e clique no botão abaixo para exportar seu relatório completo formatado em arquivo PDF.</p>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-export" onclick="exportToPDF()">
+                        <i class="fa-solid fa-download"></i> Exportar Respostas (.PDF)
+                    </button>
+                </div>
+
+                <div class="section-footer">
+                    <button type="button" class="btn btn-secondary" onclick="goToStep(5)"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                </div>
+            </section>
+
+        </form>
+
+        <!-- Template do Documento para Impressão / PDF sem margens em branco -->
+        <div id="pdfTemplate" class="pdf-template">
+            <div class="pdf-header">
+                <div class="pdf-title-block">
+                    <h1>RELATÓRIO DE ATIVIDADE PRÁTICA</h1>
+                    <h2>Engenharia de Software & Metodologias Ágeis</h2>
+                </div>
+                <div class="pdf-meta">
+                    <p><strong>Estudante:</strong> <span id="pdfStudentName">---</span></p>
+                    <p><strong>Data:</strong> <span id="pdfDate">---</span></p>
+                </div>
+            </div>
+
+            <hr class="pdf-divider">
+
+            <div class="pdf-section">
+                <h3>1. Tema Escolhido</h3>
+                <div class="pdf-box" id="pdfTheme">---</div>
+            </div>
+
+            <div class="pdf-section">
+                <h3>2. Visão Geral e Proposta do Aplicativo</h3>
+                <div class="pdf-box" id="pdfAppVision">---</div>
+            </div>
+
+            <div class="pdf-section">
+                <h3>3. Sequência do Ciclo de Desenvolvimento de Software</h3>
+                <ol class="pdf-stages-list" id="pdfStagesList">
+                    <!-- Preenchido via JS -->
+                </ol>
+            </div>
+
+            <div class="pdf-section">
+                <h3>4. Requisitos do Aplicativo</h3>
+                <ul class="pdf-req-list" id="pdfRequirementsList">
+                    <!-- Preenchido via JS -->
+                </ul>
+            </div>
+
+            <div class="pdf-section">
+                <h3>5. Planejamento de Incrementos e Estimativa de Prazos</h3>
+                <div id="pdfIncrementsList">
+                    <!-- Preenchido via JS -->
+                </div>
+            </div>
+
+            <div class="pdf-section">
+                <h3>6. Análise: Modelo Ágil vs. Modelo Cascata</h3>
+                <div class="pdf-box pdf-text" id="pdfAgileVsWaterfall">---</div>
+            </div>
+
+            <div class="pdf-footer">
+                <p>Documento gerado automaticamente pela Plataforma Interativa de Aprendizagem Ágil.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
